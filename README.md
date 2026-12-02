@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Elvin Zeynalov 👋
 
-<!--
-**Elvins-Note/Elvins-Note** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### QA Engineer | Manual Testing | API Testing | Python & Selenium
 
-Here are some ideas to get you started:
+I am a QA Engineer with 1+ year of hands-on experience in software testing. I focus on identifying issues, improving product quality, and helping teams deliver reliable user experiences.
 
-- 🔭 I’m currently working on...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧪 Skills & Tools
+
+- **Testing:** Manual Testing, Functional Testing, Regression Testing, Smoke Testing
+- **API:** Postman, REST API Testing
+- **Automation:** Python, Selenium, pytest
+- **Test Management:** Jira, Test Cases, Bug Reports
+- **Database:** SQL
+- **Web Basics:** HTML, CSS
+
+## 📂 QA Portfolio
+
+Explore my practical QA projects and sample testing documentation:
+
+**[Turbo.az QA Portfolio](https://github.com/Elvins-Note/turbo-az-qa-portfolio)**
+
+- [Manual Testing](https://github.com/Elvins-Note/turbo-az-qa-portfolio/tree/main/projects/turbo-az-manual) — sample test scenarios, test cases, and bug report format.
+- [Python + Selenium](https://github.com/Elvins-Note/turbo-az-qa-portfolio/tree/main/projects/turbo-az-selenium) — a small browser automation project using Selenium and pytest.
+- [API Testing](https://github.com/Elvins-Note/turbo-az-qa-portfolio/tree/main/projects/api-testing) — API testing examples and Postman scripts.
+
+*These are independent portfolio exercises and are not affiliated with Turbo.az.*
+
+## 🎯 What I'm Looking For
+
+I am interested in remote and freelance opportunities in QA Engineering, especially Manual QA, API Testing, and entry-level test automation.
+
+## 🤝 Connect
+
+- **GitHub:** [@Elvins-Note](https://github.com/Elvins-Note)
+- **Portfolio:** [turbo-az-qa-portfolio](https://github.com/Elvins-Note/turbo-az-qa-portfolio)
+
+---
+
+*Focused on quality, clear communication, and continuous learning.*
