@@ -19,7 +19,7 @@ Explore my practical QA projects and sample testing documentation:
 
 **[Turbo.az QA Portfolio](https://github.com/Elvins-Note/turbo-az-qa-portfolio)**
 
-- [Manual Testing](https://github.com/Elvins-Note/turbo-az-qa-portfolio/tree/main/projects/turbo-az-manual) — sample test scenarios, test cases, and bug report format.
+- - [Manual Testing](https://github.com/Elvins-Note/turbo-az-qa-portfolio/tree/main/projects/turbo-az-manual) — completed manual testing exercise with **12/12 test cases passed**. [View execution report](https://github.com/Elvins-Note/turbo-az-qa-portfolio/blob/main/projects/turbo-az-manual/TEST_EXECUTION.md).
 - [Python + Selenium](https://github.com/Elvins-Note/turbo-az-qa-portfolio/tree/main/projects/turbo-az-selenium) — a small browser automation project using Selenium and pytest.
 - [API Testing](https://github.com/Elvins-Note/turbo-az-qa-portfolio/tree/main/projects/api-testing) — API testing examples and Postman scripts.
 
